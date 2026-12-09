@@ -1,6 +1,6 @@
 [tools]
 go = "1.27"
-golangci-lint = "2.15.0"
+golangci-lint = "2.16.0"
 
 [tasks.fmt]
 run = "golangci-lint fmt"
